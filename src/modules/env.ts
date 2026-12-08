@@ -3,7 +3,7 @@
 // там нет бэкенда, поэтому работают только mock-данные гостя.
 export const IS_PAGES = import.meta.env.MODE === "pages";
 
-// "/" при локальном запуске и "/BFFHistorypigment/" на GitHub Pages (vite.config.ts → base)
+// "/" при локальном запуске и "/Historypigments-frontend/" на GitHub Pages (vite.config.ts → base)
 export const BASE_URL = import.meta.env.BASE_URL;
 
 // Путь к файлу из public/ с учётом базового адреса

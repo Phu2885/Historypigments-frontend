@@ -9,7 +9,7 @@ import LoginPage from "./pages/LoginPage";
 
 function App() {
   return (
-    // basename: на GitHub Pages приложение открывается по адресу /BFFHistorypigment/
+    // basename: на GitHub Pages приложение открывается по адресу /Historypigments-frontend/
     <BrowserRouter basename={BASE_URL.replace(/\/$/, "") || "/"}>
       <Routes>
         <Route element={<AppLayout />}>

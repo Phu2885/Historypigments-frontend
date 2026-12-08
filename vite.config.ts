@@ -4,8 +4,8 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
-// Имя репозитория — адрес приложения на GitHub Pages: https://phu2885.github.io/BFFHistorypigment/
-const REPO_NAME = 'BFFHistorypigment'
+// Имя репозитория — адрес приложения на GitHub Pages: https://phu2885.github.io/Historypigments-frontend/
+const REPO_NAME = 'Historypigments-frontend'
 
 // Сертификат для HTTPS создаётся командой npm run cert (пакет mkcert, см. scripts/make-cert.mjs).
 // Приватные ключи в git не попадают (.gitignore).

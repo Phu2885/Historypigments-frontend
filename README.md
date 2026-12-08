@@ -4,11 +4,11 @@
 (тема «Реконструкция первоначального цвета пигмента»). Бэкенд — веб-сервис на Go:
 [Phu2885/Historypigments](https://github.com/Phu2885/Historypigments) (ветка `JWT`).
 
-**Демо на GitHub Pages (только mock-данные):** https://phu2885.github.io/BFFHistorypigment/
+**Демо на GitHub Pages (только mock-данные):** https://phu2885.github.io/Historypigments-frontend/
 
 ## ЛР7: адаптивность, PWA, GitHub Pages, HTTPS
 
-- **GitHub Pages.** `npm run deploy` собирает приложение с `mode: "pages"` (`base: /BFFHistorypigment/`,
+- **GitHub Pages.** `npm run deploy` собирает приложение с `mode: "pages"` (`base: /Historypigments-frontend/`,
   `basename` у `BrowserRouter`) и публикует папку `dist` в ветку `gh-pages`. На Pages нет бэкенда,
   поэтому плитка и лента берут данные из mock-коллекции, а вход отключён.
 - **PWA.** `vite-plugin-pwa`: манифест (название, иконки 192/512, `display: standalone`) и service worker,
